@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://de3yl72lytqpw"]
+
+[ext_resource type="Script" uid="uid://so7d25j0iwdb" path="res://scenes/player/Player.cs" id="1_dovo2"]
+[ext_resource type="Texture2D" uid="uid://6f13du51sw8h" path="res://icon.svg" id="2_gmlin"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1qkqd"]
+radius = 24.0
+height = 126.0
+
+[node name="Player" type="CharacterBody2D" unique_id=420629058]
+script = ExtResource("1_dovo2")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1155937908]
+texture = ExtResource("2_gmlin")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1858098467]
+position = Vector2(0, 40)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_1qkqd")
